@@ -1,6 +1,6 @@
-##Screenshots
+## Screenshots
 
-#Setup
+# Setup
 Setup consists of two simple steps. Set up the server application on the PC and leave it running, then open this iOS client and connect to the server.
 
 ##Server
