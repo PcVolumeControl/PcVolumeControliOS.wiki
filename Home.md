@@ -1,7 +1,3 @@
-# Screenshots
-## Connect Screen
-[[https://github.com/PcVolumeControl/PcVolumeControliOS/blob/master/meta/screenshot-connect-1242x2208.png|alt=connect]]
-
 # Setup
 Setup consists of two simple steps. Set up the server application on the PC and leave it running, then open this iOS client and connect to the server.
 
