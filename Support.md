@@ -1,1 +1,1 @@
-If you need assistance with the client app
+If you need assistance with the client app, [https://github.com/PcVolumeControl/PcVolumeControliOS/issues](file an issue here in our tracker) here on github.
