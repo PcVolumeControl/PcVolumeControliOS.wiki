@@ -17,7 +17,7 @@ Grab this app from the App Store and open. Search for 'PCVolumeControl'. Punch i
 	+ Please [create a new issue](https://github.com/PcVolumeControl/PcVolumeControliOS/issues) in our bug tracker and we will try and address your findings shortly. If you found a bug with the PC server application, [file a bug in their bug tracker](https://github.com/PcVolumeControl/PcVolumeControlWindows/issues) instead.
 
 + *Can I contribute to make this app better?*
-	+ **Yes you can!** Just clone this repo, make your changes, and submit a pull request against this repo
+	+ **Yes you can!** Just clone this repo, make your changes, and submit a pull request against this repo. I suggest making a branch off the *dev* branch and making the change. Feature and bugfix branches will be merged into the *dev* branch for testing before release. Make sure to test your changes before submitting the pull request!
 
 + *Why doesn't the server use authentication for clients?*
 	+ This is something on the roadmap. Allowing anyone to connect to TCP port 3000 on the server is a bit silly. We know about it and will eventually address it.
