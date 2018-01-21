@@ -26,4 +26,4 @@ Grab this app from the App Store and open. Search for 'PCVolumeControl'. Punch i
 	+ This was a decision by the developer of the server application when writing the communication protocol for this client/server app. We just wanted to keep it simple.
 
 + *I want to make my own iOS client. Can I do that?*
-        + Yeah, you *could* do that, but it's probably easier to contribute to this one. Are there features we're missing?
+    + Yeah, you *could* do that, but it's probably easier to contribute to this one. Are there features we're missing?
