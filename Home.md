@@ -27,3 +27,7 @@ Grab this app from the App Store and open. Search for 'PCVolumeControl'. Punch i
 
 + *I want to make my own iOS client. Can I do that?*
     + Yeah, you *could* do that, but it's probably easier to contribute to this one. Are there features we're missing?
+
+# Privacy
+
+This application does not store any user data outside the device it is being run on.
